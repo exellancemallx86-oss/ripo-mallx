@@ -1,0 +1,78 @@
+# ═══════════════════════════════════════════════════════════════════════════
+#  MallX — render.yaml (Production Blueprint)
+#  Use: Render Dashboard → New → Blueprint → Connect GitHub repo
+# ═══════════════════════════════════════════════════════════════════════════
+
+services:
+
+  - type: web
+    name: mallx-api
+    runtime: docker
+    dockerfilePath: ./backend/src/MesterX.API/Dockerfile
+    dockerContext: ./backend
+    plan: starter
+    region: frankfurt
+    branch: main
+    healthCheckPath: /health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: ConnectionStrings__DefaultConnection
+        fromDatabase:
+          name: mallx-db
+          property: connectionString
+      - key: Redis__ConnectionString
+        fromService:
+          name: mallx-redis
+          type: redis
+          property: connectionString
+      - key: Jwt__Issuer
+        value: mallxpro
+      - key: Jwt__Audience
+        value: mallxpro-client
+      # Set these manually in Render Dashboard:
+      - key: Jwt__Secret
+        sync: false
+      - key: Anthropic__ApiKey
+        sync: false
+      - key: Paymob__ApiKey
+        sync: false
+      - key: Paymob__IntegrationId
+        sync: false
+      - key: Paymob__HmacSecret
+        sync: false
+      - key: Firebase__ServerKey
+        sync: false
+      - key: AllowedOrigins__0
+        sync: false
+
+  - type: web
+    name: mallx-frontend
+    runtime: node
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    plan: free
+    region: frankfurt
+    branch: main
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NEXT_PUBLIC_MALL_SLUG
+        value: mallx-demo
+      - key: NEXT_PUBLIC_API_URL
+        sync: false
+
+  - type: redis
+    name: mallx-redis
+    plan: free
+    region: frankfurt
+    maxmemoryPolicy: allkeys-lru
+
+databases:
+  - name: mallx-db
+    databaseName: mallxpro
+    user: mallx
+    plan: free
+    region: frankfurt
+    postgresMajorVersion: 16
