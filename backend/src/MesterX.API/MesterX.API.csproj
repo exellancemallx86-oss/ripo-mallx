@@ -58,6 +58,7 @@
     <ProjectReference Include="..\MesterX.Application\MesterX.Application.csproj" />
     <ProjectReference Include="..\MesterX.Domain\MesterX.Domain.csproj" />
     <ProjectReference Include="..\MesterX.Infrastructure\MesterX.Infrastructure.csproj" />
+    <ProjectReference Include="..\MesterX.Hubs\MesterX.Hubs.csproj" />
   </ItemGroup>
 
 </Project>

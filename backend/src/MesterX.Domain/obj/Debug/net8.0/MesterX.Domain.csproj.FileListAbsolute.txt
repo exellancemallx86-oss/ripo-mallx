@@ -1,0 +1,13 @@
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.csproj.AssemblyReference.cache
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.AssemblyInfoInputs.cache
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.AssemblyInfo.cs
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.csproj.CoreCompileInputs.cache
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.sourcelink.json
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/bin/Debug/net8.0/MesterX.Domain.deps.json
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/bin/Debug/net8.0/MesterX.Domain.dll
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/bin/Debug/net8.0/MesterX.Domain.pdb
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.dll
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/refint/MesterX.Domain.dll
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/MesterX.Domain.pdb
+/home/ubuntu/ripo-mallx/backend/src/MesterX.Domain/obj/Debug/net8.0/ref/MesterX.Domain.dll
